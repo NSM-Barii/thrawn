@@ -23,7 +23,7 @@ It only watches. Nothing is transmitted.
 
 ## Video
 
-Full video explaining how it all works: **[watch it on YouTube](https://youtu.be/xypUnlWVJoQ)** (video coming out Dec 20th, 11:30am)
+Full video explaining how it all works: **[watch it on YouTube](https://www.youtube.com/watch?v=pWDHh7YExsQ)**
 
 ---
 
