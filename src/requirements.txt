@@ -1,0 +1,13 @@
+rich
+pyfiglet
+requests
+scapy
+bleak
+pathlib
+gps3
+manuf
+numpy
+opencv-python
+
+# IR (system packages, not pip):  sudo apt install v4l-utils
+# Voice alerts (optional):        bash database/tts/install_tts.sh

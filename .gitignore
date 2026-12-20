@@ -1,0 +1,16 @@
+src/venv/
+src/*.pyc
+src/*.pycache
+src/__pycache__/
+
+strict/
+docs/
+database/ir/
+_archive/
+
+*.avi
+*.mp4
+
+
+
+database/tts/*.onnx* # Piper voice models — 60MB, download with database/tts/install_tts.sh
