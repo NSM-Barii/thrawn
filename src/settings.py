@@ -25,7 +25,7 @@ The links for the IR Cameras will also be shared:
 
 Contributions
 
-If you decided to use and or buy your own IR cameras and want to use it with this program, add the manufacturers USB ID to line 41. 
+If you decided to use and or buy your own IR cameras and want to use it with this program, add the manufacturers USB ID to CAMERA_USB_IDS below. 
     - Feel free to submit a pull request if you do get external cameras relative to the ones provided by default working.
 
 
@@ -35,7 +35,7 @@ If you decided to use and or buy your own IR cameras and want to use it with thi
 # THE BELOW WILL HOUSE INFORMATION THAT HELPED FIND INFO FOR IR DETECTION
 
 #
-# Flock LPR cameras strobe 850nm IR at ~10Hz (20ms on / 80ms off) in ~5s bursts when triggered. Full write-up: docs/ir.md
+# Flock LPR cameras strobe 850nm IR at ~10Hz (20ms on / 80ms off) in ~5s bursts when triggered.
 # Refs: https://github.com/Noflock/Flock-IR-Detection   https://github.com/valleytechsolutions/Flock-Noir
 #
 # CAMERA REQUIREMENTS (read this or it won't work):
@@ -65,7 +65,7 @@ RETRY_S        = 2                      # s between reconnect attempts
 
 
 # STEP 1 — NEW SPOTS (what just got brighter than the background)
-DOWNSCALE      = 4                      # block-average NxN pixels — cheap blur + speed on the Pi 5
+DOWNSCALE      = 4                      # block-average NxN pixels — cheap blur + speed
 BG_ALPHA       = 0.05                   # how fast the background baseline adapts (EMA)
 DIFF_THRESH    = 40                     # brightness jump (0-255) above baseline for a pixel to count as "lit" — noise floor measured ~4
 MAX_SPOTS      = 5                      # max new spots tracked per frame (brightest first)
