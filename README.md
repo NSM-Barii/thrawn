@@ -13,8 +13,7 @@ At night, a Flock camera lights up plates with **850nm infrared**. You can't see
 It only watches. Nothing is transmitted.
 
 <div align="center">
-  <img src="pics/rig.jpg" alt="The Thrawn 3-camera rig held in one hand, with one camera's IR LEDs glowing" width="42%"/>
-  <img src="pics/me_and_thrawn.jpg" alt="NSM Barii holding up the Thrawn rig, labeled IR Detection System" width="53%"/>
+  <img src="pics/rig.jpg" alt="The Thrawn 3-camera rig held in one hand, with one camera's IR LEDs glowing" width="60%"/>
   <p><em>The 3-camera rig, fully 3D printed</em></p>
   <img src="pics/detections.jpg" alt="Four Thrawn camera views from one drive, each with a red FLOCK IR alert" width="90%"/>
   <p><em>Four alerts from one drive. Red = the rhythm matched, yellow = still being checked</em></p>
@@ -42,7 +41,7 @@ No AI, just brightness and timing. Every number it uses is in `src/settings.py`.
 
 <div align="center">
   <img src="pics/ir_flashlight.jpg" alt="An infrared flashlight glowing purple on camera, with the Thrawn rig and its IR LEDs behind it" width="80%"/>
-  <p><em>An infrared flashlight next to the rig. Your eyes can barely see this light, but a camera can</em></p>
+  <p><em>An infrared flashlight next to the rig. Humans can't see infrared. At most you'd see a faint red glow, which is the little bit that leaks into visible light. The camera picks up the infrared itself</em></p>
 </div>
 
 ---
