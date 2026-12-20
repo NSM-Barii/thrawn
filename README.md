@@ -23,9 +23,7 @@ It only watches. Nothing is transmitted.
 
 ## Video
 
-Full video explaining how it all works: **YouTube link :?** (not uploaded yet)
-
-<!-- TODO: put the YouTube link here -->
+Full video explaining how it all works: **[watch it on YouTube](https://youtu.be/xypUnlWVJoQ)** (video coming out Dec 20th, 11:30am)
 
 ---
 
@@ -119,7 +117,6 @@ python3 main.py                   # find and watch every camera
 python3 main.py --list            # list your cameras and their ports
 python3 main.py -r                # also record raw video to database/ir/recordings/
 python3 main.py -nt               # no voice alerts
-python3 main.py -ir video.avi     # replay a recording
 python3 main.py -h                # all options
 ```
 
