@@ -1,4 +1,4 @@
-# Thrawn
+# Thrawn: Detect Flock Cameras with Infrared
 
 <div align="center">
   <img src="pics/detections.jpg" alt="Four Thrawn camera views from one drive, each with a red FLOCK IR alert" width="90%"/>
