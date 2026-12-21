@@ -1,8 +1,9 @@
-<div align="center">
-  <img src="assets/banner.svg" alt="THRAWN" width="100%"/>
-</div>
-
 # Thrawn
+
+<div align="center">
+  <img src="pics/detections.jpg" alt="Four Thrawn camera views from one drive, each with a red FLOCK IR alert" width="90%"/>
+  <p><em>Four alerts from one drive. Red = the rhythm matched, yellow = still being checked</em></p>
+</div>
 
 > **Work in progress.** Detection works, but expect things to change.
 
@@ -15,8 +16,6 @@ It only watches. Nothing is transmitted.
 <div align="center">
   <img src="pics/rig.jpg" alt="The Thrawn 3-camera rig held in one hand, with one camera's IR LEDs glowing" width="60%"/>
   <p><em>The 3-camera rig, fully 3D printed</em></p>
-  <img src="pics/detections.jpg" alt="Four Thrawn camera views from one drive, each with a red FLOCK IR alert" width="90%"/>
-  <p><em>Four alerts from one drive. Red = the rhythm matched, yellow = still being checked</em></p>
 </div>
 
 ---
